@@ -1,0 +1,8 @@
+{
+  "name": "health",
+  "lang": "go",
+  "api": {
+    "specs": [{ "type": "http", "prefix": "/", "name": "health_api" }],
+    "expose": [{ "gateway": "api", "path": "/{*rest}" }]
+  }
+}
