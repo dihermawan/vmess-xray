@@ -1,7 +1,7 @@
 # Xray Core
 
 The existing Dockerfile and `deplexo.yaml` continue to define the Xray/NGINX
-deployment. The repository also contains a separate Encore app linked to
+deployment. The repository also contains a separate Encore app configured for
 Encore Cloud app `xray-core-qte2`; its Go service exposes `GET /health`.
 That endpoint reports the Encore service's health and does not start or monitor
 the Docker-based Xray service.
